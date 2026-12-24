@@ -85,7 +85,7 @@
   </g>
 
   <!-- role line -->
-  <text x="215" y="262" font-family="ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="15" letter-spacing="3" fill="#8b94a7">RESEARCHER AND ENGINEER · FOUNDER, RANKSAGA LTD</text>
+  <text x="215" y="262" font-family="ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="15" letter-spacing="3" fill="#8b94a7">RESEARCHING AND ENGINEERING AGENTIC SOLUTIONS</text>
 
   <!-- signal flow -->
   <line x1="215" y1="296" x2="1120" y2="296" stroke="#1c2233" stroke-width="2"/>

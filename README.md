@@ -11,12 +11,12 @@
   <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=13941428">Papers</a> ·
   <a href="https://orcid.org/0009-0003-7346-1772">ORCID</a> ·
   <a href="https://www.linkedin.com/in/pseo/">LinkedIn</a> ·
-  <a href="mailto:hi@ranksaga.com">Email</a>
+  <a href="mailto:tejaswi33@gmail.com">Email</a>
 </p>
 
 I measure how AI agents find, choose and pay for things, and I publish the method, code and data so anyone can check the result. I also fix bugs in the open-source projects those agents depend on.
 
-I am the founder of [RankSaga Ltd](https://ranksaga.com), a London AI research and development company. Most of my published work carries my former name, Tejaswi Suresh.
+I research and engineer agentic solutions. Most of my published work carries my former name, Tejaswi Suresh.
 
 ## What I found
 
@@ -67,4 +67,4 @@ About 60 fixes so far. A few of them:
 
 ---
 
-Working on agent payments or signed agent identity? Write to [hi@ranksaga.com](mailto:hi@ranksaga.com).
+Working on agent payments or signed agent identity? Write to [tejaswi33@gmail.com](mailto:tejaswi33@gmail.com).
