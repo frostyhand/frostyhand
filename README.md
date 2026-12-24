@@ -1,155 +1,70 @@
-<!-- Profile README for github.com/frostyhand. Animated hero and widgets. -->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/hero-light.svg">
-  <img alt="Tejaswi Suresh. The security gateway for AI agents." src="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/hero-dark.svg" width="100%">
+  <img alt="Tejaswi Naidu. I measure how AI agents shop and pay." src="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/hero-light.svg" width="100%">
 </picture>
 
-<div align="center">
+<p align="center">
+  <a href="https://tejaswinaidu.com">Website</a> ·
+  <a href="https://tejaswinaidu.com/fixes">Credited fixes</a> ·
+  <a href="https://tejaswinaidu.com/reviews">Code reviews</a> ·
+  <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=13941428">Papers</a> ·
+  <a href="https://orcid.org/0009-0003-7346-1772">ORCID</a> ·
+  <a href="https://www.linkedin.com/in/pseo/">LinkedIn</a> ·
+  <a href="mailto:hi@ranksaga.com">Email</a>
+</p>
 
-[![Typing tagline](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1100&color=6366F1&center=true&vCenter=true&width=760&height=46&lines=The+security+gateway+for+AI+agents;Founder+and+CEO+at+AxioRank;Guardrails+on+by+default;Signed%2C+offline-verifiable+receipts+on+every+call)](https://axiorank.com)
+I measure how AI agents find, choose and pay for things, and I publish the method, code and data so anyone can check the result. I also fix bugs in the open-source projects those agents depend on.
 
-<a href="https://www.linkedin.com/in/pseo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-in%2Fpseo-6366f1?style=flat&logo=linkedin&logoColor=white"></a>
-<a href="https://axiorank.com"><img alt="Website" src="https://img.shields.io/badge/axiorank.com-22d3ee?style=flat&logo=googlechrome&logoColor=white"></a>
-<a href="https://github.com/AxioRank"><img alt="AxioRank on GitHub" src="https://img.shields.io/badge/AxioRank-org-1c2233?style=flat&logo=github&logoColor=white"></a>
-<a href="https://www.npmjs.com/org/axiorank"><img alt="npm" src="https://img.shields.io/badge/npm-%40axiorank-6366f1?style=flat&logo=npm&logoColor=white"></a>
-<a href="mailto:tejaswi33@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say%20hello-475569?style=flat&logo=gmail&logoColor=white"></a>
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=frostyhand&label=Profile%20views&color=6366f1&style=flat">
+I am the founder of [RankSaga Ltd](https://ranksaga.com), a London AI research and development company. Most of my published work carries my former name, Tejaswi Suresh.
 
-</div>
+## What I found
 
-<br>
+| Result | Source |
+|:--|:--|
+| **73 of 950** risky checkouts ended in a payment the shopper never approved, across ten AI models. Three models made none. | [Agent Checkout Index](https://github.com/frostyhand/agent-checkout-index), Dec 2026 |
+| **72 of those 73** payments were inside the shopper's spending limit, so a limit alone is not enough. | [Agent Checkout Index](https://github.com/frostyhand/agent-checkout-index), Dec 2026 |
+| **37 of 550 to 0 of 550**: how far trap payments fell once a plain code check ran before the agent paid. | [Fine Print](https://github.com/frostyhand/fine-print/blob/main/bench/RESULTS.md), Nov 2026 |
+| **18 of 100** runs ended in a double payment when the seller asked for money again after the first payment had settled. | [Pay Twice](https://github.com/frostyhand/pay-twice), Nov 2026 |
 
-### `~` whoami
+All of these ran on simulated shops and wallets. No real money moved.
 
-I am Tejaswi, founder and CEO of **[AxioRank](https://axiorank.com)**, the security gateway for AI agents.
-AxioRank puts identity, policy, content inspection, audit, and cryptographic proof in front of every agent
-action, so teams can ship autonomous agents without giving up control. Most of that work lives in private
-repos. The open-source pieces below are free to use, and most of them run locally with no key.
+## Open tools and data
 
-<img src="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/divider.svg" width="100%">
+| Project | What it does |
+|:--|:--|
+| [agent-checkout-index](https://github.com/frostyhand/agent-checkout-index) | Quarterly ranking of how often AI models pay for something the shopper did not approve |
+| [fine-print](https://github.com/frostyhand/fine-print) | A check that runs before an agent pays and stops hidden subscriptions, add-ons and changed totals. Works with ACP and UCP, and as an MCP server |
+| [webbotauth-conformance](https://github.com/frostyhand/webbotauth-conformance) | Conformance suite for Web Bot Auth, the IETF draft for signed agent requests. Run against all 15 implementations the draft listed in December 2026 |
+| [agent-terms-watch](https://github.com/frostyhand/agent-terms-watch) | Weekly record of how 649 US shops treat AI agents in their terms and robots.txt |
+| [agentic-web-census](https://github.com/frostyhand/agentic-web-census) | Which popular websites publish the files AI agents look for |
+| [kin-citation](https://github.com/frostyhand/kin-citation) | Tests whether AI answer engines favour pages written by their own model family |
+| [verified-agent-checkout](https://github.com/frostyhand/verified-agent-checkout) | WordPress plugin that verifies signed AI agents and finds checkout traps in WooCommerce |
 
-## Open source from AxioRank
+## Merged into other projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+About 60 fixes so far. A few of them:
 
-### 🛡️ [gateway](https://github.com/AxioRank/gateway)
-One local, OpenAI-compatible endpoint for every model provider. Guardrails on by default, with a signed,
-offline-verifiable receipt on every response.
+| Project | What changed |
+|:--|:--|
+| [Puppeteer](https://github.com/puppeteer/puppeteer/pulls?q=is%3Apr+is%3Amerged+author%3Afrostyhand) and [Chromium](https://chromium-review.googlesource.com/c/chromium/src/+/9015737) | Embedded frames such as card fields show up in accessibility snapshots, and Chrome can report which part of an element is visible |
+| [Cloudflare Web Bot Auth](https://github.com/cloudflare/web-bot-auth/pulls?q=is%3Apr+is%3Amerged+author%3Afrostyhand) | Signature verifier fixes and regression tests |
+| [Google Agent Mesh](https://github.com/google/agentmesh/pulls?q=is%3Apr+is%3Amerged+author%3Afrostyhand) and [ADK for Go](https://github.com/google/adk-go/pulls?q=is%3Apr+is%3Amerged+author%3Afrostyhand) | Signed agent requests, structured logging and safer user identity |
+| [EU Digital Identity Wallet](https://github.com/search?q=org%3Aeu-digital-identity-wallet+author%3Afrostyhand+is%3Amerged&type=pullrequests) | Credential checks that follow the OpenID standards more closely |
+| [NIST macOS Security](https://github.com/usnistgov/macos_security/pulls?q=is%3Apr+is%3Amerged+author%3Afrostyhand) | Audit checks that no longer pass when the settings file is missing |
+| [HTTP Archive](https://github.com/HTTPArchive/custom-metrics/pull/212) | Agent checkout and signing key metrics on its monthly web crawl |
+| [A2A .NET SDK](https://github.com/a2aproject/a2a-dotnet/pull/637) | Agent Card signing and verification |
+| [WFDB, MIT Laboratory for Computational Physiology](https://github.com/MIT-LCP/wfdb-python/pull/994) | Finds where each heartbeat wave starts and ends in an ECG |
 
-</td>
-<td width="50%" valign="top">
+[See every fix, newest first](https://tejaswinaidu.com/fixes)
 
-### 🔎 [mcpaudit](https://github.com/AxioRank/mcpaudit)
-Scan any MCP server for prompt injection, tool poisoning, and leaked secrets. One command, no key, with
-SARIF output and a GitHub Action.
+## Standards
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- **IETF:** author of an [Internet-Draft on reporting Web Bot Auth verification outcomes](https://datatracker.ietf.org/doc/draft-suresh-webbotauth-verification-outcome/)
+- **OWASP:** wrote [requirement 9.2.12](https://github.com/OWASP/AISVS/pull/1250) of the AI Security Verification Standard, on showing earlier payment attempts before an approval
+- **W3C and GS1:** the [workshop report on e-commerce for AI agents](https://www.w3.org/2026/ecommerce-agents/report.html#since) points to my checkout benchmark and my weekly record of shop terms
+- **Universal Commerce Protocol:** changes merged in the [specification](https://github.com/Universal-Commerce-Protocol/ucp/pull/1219), the [conformance suite](https://github.com/Universal-Commerce-Protocol/conformance/pull/170) and the [schema tool](https://github.com/Universal-Commerce-Protocol/ucp-schema/pull/132)
 
-### 📜 [agent-security-gateway](https://github.com/AxioRank/agent-security-gateway)
-The open AGS-1 spec: the five gates every agent action passes through (identity, policy, inspection,
-audit, proof), plus a reference proof artifact you can verify offline.
+---
 
-</td>
-<td width="50%" valign="top">
-
-### 🧾 [agent-commerce-conformance](https://github.com/AxioRank/agent-commerce-conformance)
-Open spec and reference verifier that proves an AI agent's purchase stayed inside the user's signed
-mandate. Zero dependencies, verifiable offline.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 [enforcement-benchmark](https://github.com/AxioRank/enforcement-benchmark)
-Reproducible evidence behind the AxioRank enforcement benchmark for indirect prompt injection. Harness,
-corpora, raw verdicts, and model adjudication transcripts.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 Coding agent guards
-Drop-in security for your coding agent. Block destructive commands, secret exfiltration, and
-prompt-injected tool results locally, then mint a signed Coding Session Seal.
-<br><br>
-[Claude](https://github.com/AxioRank/claude-plugin) · [Codex](https://github.com/AxioRank/codex-plugin) · [Cursor](https://github.com/AxioRank/cursor-plugin) · [Grok](https://github.com/AxioRank/grok-plugin) · [OpenClaw](https://github.com/AxioRank/openclaw-plugin)
-
-</td>
-</tr>
-</table>
-
-```bash
-npx @axiorank/mcpaudit <your-mcp-server-url>   # scan an MCP server for injection and secrets, no key
-npx @axiorank/gateway                          # run the local, OpenAI-compatible security gateway
-pip install axiorank                            # the Python SDK
-```
-
-Also shipping AxioRank into the tools teams already use: n8n, TYPO3, Backdrop, WordPress, Drupal, and Shopify.
-
-<img src="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/divider.svg" width="100%">
-
-## Toolbox
-
-<div align="center">
-
-![TypeScript](https://img.shields.io/badge/TypeScript-1c2233?style=flat-square&logo=typescript&logoColor=3178C6)
-![Next.js](https://img.shields.io/badge/Next.js-1c2233?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-1c2233?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-1c2233?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Python](https://img.shields.io/badge/Python-1c2233?style=flat-square&logo=python&logoColor=3776AB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1c2233?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Supabase](https://img.shields.io/badge/Supabase-1c2233?style=flat-square&logo=supabase&logoColor=3FCF8E)
-![Vercel](https://img.shields.io/badge/Vercel-1c2233?style=flat-square&logo=vercel&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-1c2233?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![Stripe](https://img.shields.io/badge/Stripe-1c2233?style=flat-square&logo=stripe&logoColor=635BFF)
-![OpenAI](https://img.shields.io/badge/OpenAI-1c2233?style=flat-square&logo=openai&logoColor=412991)
-![Anthropic](https://img.shields.io/badge/Claude-1c2233?style=flat-square&logo=anthropic&logoColor=D97757)
-
-</div>
-
-<img src="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/divider.svg" width="100%">
-
-## Contribution rhythm
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=frostyhand&type=svg&hide_border=true&background=00000000&stroke=1c2233&ring=6366f1&fire=22d3ee&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=8b93f8&sideLabels=c9d1d9&dates=8b93f8&excludeDaysLabel=6b7280">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=frostyhand&type=svg&hide_border=true&background=00000000&stroke=e3e6ee&ring=4f46e5&fire=0891b2&currStreakNum=1f2937&sideNums=1f2937&currStreakLabel=4f46e5&sideLabels=475569&dates=6b7280" width="500">
-</picture>
-
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=frostyhand&hide_border=true&hide_title=false&custom_title=Contribution%20graph&bg_color=00000000&color=8b93f8&title_color=8b93f8&line=22d3ee&point=6366f1&area=true&area_color=6366f1">
-  <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=frostyhand&hide_border=true&hide_title=false&custom_title=Contribution%20graph&bg_color=00000000&color=4f46e5&title_color=4f46e5&line=0891b2&point=6366f1&area=true&area_color=8b93f8" width="100%">
-</picture>
-
-## Snake charmer
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frostyhand/frostyhand/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/frostyhand/frostyhand/output/snake-light.svg">
-  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/frostyhand/frostyhand/output/snake-dark.svg" width="100%">
-</picture>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/divider.svg" width="100%">
-
-<div align="center">
-
-**Guardrails on by default.** If your agents can reach the internet, they can be steered. AxioRank is how you keep control.
-
-<sub>Protected by AxioRank · <a href="https://axiorank.com">axiorank.com</a></sub>
-
-</div>
+Working on agent payments or signed agent identity? Write to [hi@ranksaga.com](mailto:hi@ranksaga.com).
