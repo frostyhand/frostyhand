@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/hero-light.svg">
-  <img alt="Tejaswi Naidu. I measure how AI agents shop and pay." src="https://raw.githubusercontent.com/frostyhand/frostyhand/main/assets/hero-light.svg" width="100%">
-</picture>
-
 <p align="center">
   <a href="https://tejaswinaidu.com">Website</a> ·
   <a href="https://tejaswinaidu.com/fixes">Credited fixes</a> ·
